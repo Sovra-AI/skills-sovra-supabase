@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-supabase",
+  "description": "Run Supabase on your own computer, in Docker, with nothing in the cloud: a database, sign-in for your app's users, file storage and code that runs in the background. Sovra sets it up, builds on it and looks after it. Anything that deletes data asks you first."
+}
